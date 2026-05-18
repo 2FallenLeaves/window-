@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="popup()">window 객체 속성</button>
+
+<script>
+
+    function popup(){
+
+        document.write(`웹 브라우저의 너비: ${window.innerWidth} <br>`);
+        document.write(`웹 브라우저의 높이: ${window.innerHeight} <br>`);
+        document.write(`웹 브라우저의 창의 너비: ${window.outerWidth} <br>`);
+        document.write(`웹 브라우저의 창의 높이: ${window.outerHeight} <br>`);
+        document.write(`창 위쪽과 모니터 사이 간격: ${window.screenTop} <br>`);
+        document.write(`창 왼쪽과 모니터 사이 간격: ${window.screenLeft} <br>`);
+        document.write(`스크롤 가로 위치: ${window.scrollX} <br>`);
+        document.write(`스크롤 세로 위치: ${window.scrollY} <br>`);
+
+    }
+
+</script>
+
+</body>
+</html>
